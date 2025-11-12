@@ -13,7 +13,7 @@ export default function Home() {
           QA Consultant
         </p>
         <p className="text-muted-foreground max-w-prose leading-relaxed">
-          Based in Irvine, California, United States.
+          Based in Irvine, United States.
         </p>
 
         <p className="text-muted-foreground max-w-prose leading-relaxed">
