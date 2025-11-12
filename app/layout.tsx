@@ -18,33 +18,33 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Nik Blog",
-    template: "%s · Nik Blog",
+    default: "Dima Blog",
+    template: "%s · Doma Blog",
   },
   description: "Personal blog and notes",
   other: {
     // Opt-out hints for some AI crawlers that respect meta tags
     robots: "noai, noimageai",
   },
-  metadataBase: new URL("https://www.nikitatysiachnyi.com"),
+  metadataBase: new URL("https://www.kyiashko.dev"),
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Nik Blog",
+    title: "Dima Blog",
     description: "Personal blog and notes",
-    url: "https://www.nikitatysiachnyi.com",
-    siteName: "Nik Blog",
-    images: [{ url: "https://www.nikitatysiachnyi.com/og-image.png" }],
+    url: "https://www.kyiashko.dev",
+    siteName: "Dima Blog",
+    images: [{ url: "https://www.kyiashko.dev/og-image.png" }],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Nik Blog",
+    title: "Dima Blog",
     description: "Personal blog and notes",
-    site: "@nikitatysiachnyi",
-    creator: "@nikitatysiachnyi",
-    images: ["https://www.nikitatysiachnyi.com/og-image.png"],
+    site: "@kyiashko",
+    creator: "@kyiashko",
+    images: ["https://www.kyiashko.dev/og-image.png"],
   },
 };
 
@@ -80,7 +80,7 @@ export default function RootLayout({
           <header className="bg-background/80 supports-[backdrop-filter]:bg-background/60 sticky top-0 z-40 -mx-6 border-b border-black/10 backdrop-blur dark:border-white/10">
             <nav className="mx-auto flex h-14 max-w-6xl items-center justify-between px-6">
               <Link href="/" className="font-semibold tracking-tight">
-                Nik
+                Kyiashko
               </Link>
               <div className="flex items-center gap-5 text-sm">
                 <Link href="/blog" className="hover:opacity-80">
@@ -100,7 +100,7 @@ export default function RootLayout({
             {children}
           </main>
           <footer className="text-muted-foreground pb-10 text-xs">
-            © {new Date().getFullYear()} Nik. All rights reserved.
+            © {new Date().getFullYear()} Kyiashko. All rights reserved.
           </footer>
           <Analytics />
         </div>

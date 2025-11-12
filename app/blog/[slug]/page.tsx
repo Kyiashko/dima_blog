@@ -17,7 +17,7 @@ export async function generateMetadata({
   const post = await getPostBySlug(slug);
   if (!post) return {};
   const ogImage =
-    post.frontmatter.ogImage || "https://www.nikitatysiachnyi.com/og-image.png";
+    post.frontmatter.ogImage || "https://www.kyiashko.dev/og-image.png";
   return {
     title: post.frontmatter.title,
     description: post.frontmatter.excerpt,
@@ -28,15 +28,15 @@ export async function generateMetadata({
       title: post.frontmatter.title,
       description: post.frontmatter.excerpt,
       type: "article",
-      url: `https://www.nikitatysiachnyi.com/blog/${slug}`,
+      url: `https://www.kyiashko.dev/blog/${slug}`,
       images: [{ url: ogImage }],
     },
     twitter: {
       card: "summary_large_image",
       title: post.frontmatter.title,
       description: post.frontmatter.excerpt,
-      site: "@nikitatysiachnyi",
-      creator: "@nikitatysiachnyi",
+      site: "@kyiashko",
+      creator: "@kyiashko",
       images: [ogImage],
     },
   };
@@ -58,14 +58,12 @@ export default async function PostPage({
     datePublished: post.frontmatter.date,
     author: {
       "@type": "Person",
-      name: "Nikita Tysiachnyi",
+      name: "Dima Kyiashko",
     },
-    image:
-      post.frontmatter.ogImage ||
-      "https://www.nikitatysiachnyi.com/og-image.png",
+    image: post.frontmatter.ogImage || "https://www.kyiashko.dev/og-image.png",
     mainEntityOfPage: {
       "@type": "WebPage",
-      "@id": `https://www.nikitatysiachnyi.com/blog/${slug}`,
+      "@id": `https://www.kyiashko.dev/blog/${slug}`,
     },
   };
   return (

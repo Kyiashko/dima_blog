@@ -1,20 +1,25 @@
 ---
 title: Hello World
-date: 2025-01-01
+date: 2025-11-12
 excerpt: First post.
 tags: [intro]
 ---
 
-Hi, I’m Nikita Tysiachnyi - a software engineer based in Düsseldorf, Germany.
+Hi, I’m Dima Kyiashko 👋
 
-I started this blog to document what I’m learning, keep handy references for myself, and occasionally share ideas that might help others. Expect posts about TypeScript, React/Next.js, Python, backend services, cloud tooling, and the small habits that make building products more enjoyable.
+I’m a Senior Software Developer in Test (SDET) based in Irvine, California.
 
-Why I’m writing here:
+I started this blog to document what I'm learning, keep useful references in one place, and share ideas that might help other engineers. You'll find posts about testing frameworks, AI system evaluation, and building AI agents — all grounded in real projects and hands-on experience.
 
-- To clarify my own thinking by writing
-- To keep notes I’ll want to revisit later
-- To share solutions that saved me time
+Why I write here:
 
-If you’d like to say hi, head over to the [Contact](/contact) page.
+- To sharpen my own thinking through writing
+- To capture notes and lessons I'll want to revisit later
+- To share practical solutions that have saved me time
 
-Thanks for reading - Nikita
+If you'd like to get in touch, visit the [Contact](/contact)
+page — I'd love to connect.
+
+Thanks for reading,
+Dima
+

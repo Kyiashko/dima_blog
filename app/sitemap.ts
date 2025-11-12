@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { getPostSlugs } from "@/lib/md";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const baseUrl = "https://www.nikitatysiachnyi.com";
+  const baseUrl = "https://www.kyiashko.dev";
   const staticRoutes = ["/", "/blog", "/projects", "/contact"];
   const postSlugs = getPostSlugs();
 
