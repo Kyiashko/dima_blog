@@ -9,20 +9,16 @@ export const metadata = {
 
 const cardsData = [
   {
-    title: "X",
-    href: "https://x.com/niktysiachnyi",
-  },
-  {
     title: "Email",
-    href: "mailto:nikita.tysiachnyi@gmail.com",
+    href: "mailto:d.kyiashko@gmail.com",
   },
   {
     title: "LinkedIn",
-    href: "https://linkedin.com/in/niktys",
+    href: "https://www.linkedin.com/in/dmitry-kyiashko/",
   },
   {
     title: "GitHub",
-    href: "https://github.com/tysiachnyi",
+    href: "https://github.com/Kyiashko",
   },
 ];
 

@@ -61,7 +61,3 @@ posts/                        # My posts
 - Set `metadataBase` (site URL) in `app/layout.tsx`
 - Add `sitemap` and `robots` if needed
 - Add an OG image generator
-
-### License (public repo note)
-
-All code and content in this repository are © 2025 Nikita Tysiachnyi. All rights reserved. See `LICENSE`.

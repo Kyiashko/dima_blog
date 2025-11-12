@@ -1,4 +1,4 @@
-const USER = "tysiachnyi";
+const USER = "Kyiashko";
 const TOPIC = "project";
 
 const headers = {
@@ -65,7 +65,7 @@ export async function getProjectReadmeMarkdown(
 }
 
 export async function getProject(slug: string): Promise<Project> {
-  const res = await fetch(`https://api.github.com/repos/tysiachnyi/${slug}`, {
+  const res = await fetch(`https://api.github.com/repos/${USER}/${slug}`, {
     headers: { Accept: "application/vnd.github+json" },
     next: { revalidate: 3600 },
   });

@@ -5,15 +5,15 @@ export default function Home() {
     <section className="font-sans">
       <div className="space-y-6">
         <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl">
-          Hi, I&apos;m Nik
+          Hi, I&apos;m Dima
         </h1>
 
         <p className="max-w-prose leading-relaxed">
-          I&apos;m a software engineer with a bachelor&apos;s degree in computer
-          science.
+          I&apos;m a Senior Test Automation Engineer (AI & ML Systems)| SDET |
+          QA Consultant
         </p>
         <p className="text-muted-foreground max-w-prose leading-relaxed">
-          Based in Düsseldorf, Germany.
+          Based in Irvine, California, United States.
         </p>
 
         <p className="text-muted-foreground max-w-prose leading-relaxed">
@@ -22,9 +22,11 @@ export default function Home() {
         </p>
 
         <p className="text-muted-foreground max-w-prose leading-relaxed">
-          Interests: AI/ML, Web development, and API design. I work mainly with
-          TypeScript/Node.js and Python, and I like React, Next.js, Tailwind
-          CSS, AWS, PostgreSQL, and MongoDB.
+          Interests: AI quality assurance, test automation, prompt engineering,
+          LLM evaluation, and MLOps. I work mainly with Python and TypeScript,
+          and enjoy building robust test frameworks for AI/ML systems using
+          tools like Pytest, Playwright, and cloud platforms such as AWS and
+          Azure.
         </p>
 
         <div className="grid gap-3 sm:grid-cols-3">
